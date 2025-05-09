@@ -41,3 +41,4 @@
 2025-05-29 15:27:38 add integration tests
 2025-01-28 04:57:23 rebuild project
 2025-08-10 22:33:54 initial commit
+2025-05-09 17:44:55 update configs for prod
